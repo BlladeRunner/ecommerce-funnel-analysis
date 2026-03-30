@@ -1,0 +1,16 @@
+# Data files
+data/raw/*.csv
+data/raw/*.db
+
+# Processed data (если появится)
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
